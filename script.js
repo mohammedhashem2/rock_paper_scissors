@@ -62,16 +62,9 @@ function playGames() {
 
 
 console.log(playGames())
-console.log(playGames())
-console.log(playGames())
-console.log(playGames())
-console.log(playGames())
-
-
-
-console.log(humanScore)
-console.log(computerScore)
 
 
 
 
+console.log(`your score is ${humanScore}`)
+console.log(`computerScore is ${computerScore}`)
