@@ -22,10 +22,13 @@ let humanScore = 0;
 let computerScore = 0;
 
 
-function playGames() {
-    const humanSelection = getHumanChoice(prompt("Enter your choice Rock,Paper,Scissors: ").toLowerCase());
-    const computerSelection = getComputerChoice();
 
+
+function playGames(userselection, computerSelection) {
+
+
+    console.log("Computer:", computerSelection);
+    console.log("Human:", userselection);
 
 
     function playRound(humanChoice, computerChoice) {
@@ -54,17 +57,44 @@ function playGames() {
             return "You lose";
 
         }
+
     }
 
-    return playRound(humanSelection, computerSelection);
+    return playRound(userselection, computerSelection);
 
 }
 
+const humanScorepoint = document.querySelector(".humanscore")
+const computerScorepoint = document.querySelector(".computerscore")
+const btn = document.querySelectorAll("button");
+const results = document.querySelector(".results")
+btn.forEach((button) => {
+    button.addEventListener("click", (e) => {
+        e.preventDefault()
+        const humanSelection = getHumanChoice(button.textContent)
+        const cSelection = getComputerChoice();
+        results.textContent = playGames(humanSelection, cSelection)
+        humanScorepoint.textContent = humanScore;
+        computerScorepoint.textContent = computerScore;
+        for (let i = 0; i < 5; i++) { }
+        if (humanScore === 5) {
+            alert("You Win!")
+        }
+        else if (computerScore === 5) {
+            alert("You Lose!")
+        }
+        else {
+            alert("it's draw")
+        }
 
-console.log(playGames())
+    }
+    )
+})
 
 
 
 
-console.log(`your score is ${humanScore}`)
-console.log(`computerScore is ${computerScore}`)
+
+
+
+
