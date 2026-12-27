@@ -27,8 +27,7 @@ let computerScore = 0;
 function playGames(userselection, computerSelection) {
 
 
-    console.log("Computer:", computerSelection);
-    console.log("Human:", userselection);
+    
 
 
     function playRound(humanChoice, computerChoice) {
@@ -73,19 +72,9 @@ btn.forEach((button) => {
         e.preventDefault()
         const humanSelection = getHumanChoice(button.textContent)
         const cSelection = getComputerChoice();
-        results.textContent = playGames(humanSelection, cSelection)
+        results.textContent = `human choice:${humanSelection} and computer choice:${cSelection} so   ${playGames(humanSelection, cSelection)}`
         humanScorepoint.textContent = humanScore;
         computerScorepoint.textContent = computerScore;
-        for (let i = 0; i < 5; i++) { }
-        if (humanScore === 5) {
-            alert("You Win!")
-        }
-        else if (computerScore === 5) {
-            alert("You Lose!")
-        }
-        else {
-            alert("it's draw")
-        }
 
     }
     )

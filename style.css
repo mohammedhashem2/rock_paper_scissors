@@ -1,10 +1,42 @@
-.btnContainer{
+.btnContainer {
     display: flex;
-    
+    justify-content: center;
+    gap: 20px;
+    margin: 20px;
+
 }
 
 
-button{
-    margin: 10px;
-    padding: 50px;
+button {
+    display: flex;
+    justify-content: center;
+    align-items: end;
+    padding-bottom: 20px;
+    height: 300px;
+    width: 300px;
+    background-color: #7C0902;
+    color: aliceblue;
+    font-size: 20px;
+    font-weight: 600;
+
+}
+
+s {
+    text-decoration: solid;
+
+}
+
+.scoreBox {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.score {
+    padding-left: 100px;
+    padding-right: 100px;
+    display: flex;
+    gap: 10px;
+    border: 2px solid;
+    justify-content: center;
 }
